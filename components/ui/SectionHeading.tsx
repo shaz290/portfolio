@@ -18,14 +18,14 @@ export function SectionHeading({ label, title, subtitle }: SectionHeadingProps) 
       initial={{ opacity: 0, y: 30 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-      className="text-center mb-16"
+      className="text-center mb-10 md:mb-14"
     >
       <p className="font-mono text-xs tracking-widest text-neon-blue uppercase mb-3">{label}</p>
-      <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-3 md:mb-4">
         {title}
       </h2>
       {subtitle && (
-        <p className="text-slate-400 max-w-2xl mx-auto text-base md:text-lg">{subtitle}</p>
+        <p className="text-slate-400 max-w-2xl mx-auto text-sm sm:text-base md:text-lg">{subtitle}</p>
       )}
       <div className="flex items-center justify-center gap-2 mt-6">
         <motion.div

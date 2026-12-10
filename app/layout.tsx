@@ -1,13 +1,10 @@
 import type { Metadata } from 'next'
 import '../styles/globals.css'
-import { CustomCursor } from '@/components/ui/CustomCursor'
-import { PageLoader } from '@/components/ui/PageLoader'
-import { ParticlesBackground } from '@/components/ui/ParticlesBackground'
 
 export const metadata: Metadata = {
-  title: 'MD Shaz Ahmed | Software Engineer (.NET / React.js)',
+  title: 'MD Shaz Ahmed | Full Stack Developer (.NET / React.js)',
   description:
-    '.NET Backend Developer with 4.5 years of professional experience delivering scalable and high-performance healthcare applications. Expert in C#, ASP.NET Core, SQL Server, Kafka, and microservices architecture.',
+    'Full Stack Developer with 5.5 years of experience building healthcare and enterprise platforms. Skilled in C#, ASP.NET Core, SQL Server, React.js, Kafka, and microservices architecture.',
   keywords: [
     'MD Shaz Ahmed',
     '.NET Developer',
@@ -26,16 +23,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    title: 'MD Shaz Ahmed | Software Engineer (.NET / React.js)',
+    title: 'MD Shaz Ahmed | Full Stack Developer (.NET / React.js)',
     description:
-      '.NET Backend Developer with 4.5 years of experience in scalable healthcare applications.',
+      'Full Stack Developer with 5.5 years of experience building healthcare and enterprise platforms.',
     siteName: 'MD Shaz Ahmed Portfolio',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'MD Shaz Ahmed | Software Engineer (.NET / React.js)',
+    title: 'MD Shaz Ahmed | Full Stack Developer (.NET / React.js)',
     description:
-      '.NET Backend Developer with 4.5 years of experience in scalable healthcare applications.',
+      'Full Stack Developer with 5.5 years of experience building healthcare and enterprise platforms.',
   },
   robots: {
     index: true,
@@ -58,9 +55,6 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className="bg-dark-base text-slate-200 font-body antialiased relative overflow-x-hidden">
-        <PageLoader />
-        <CustomCursor />
-        <ParticlesBackground />
         <div className="relative z-10">
           {children}
         </div>

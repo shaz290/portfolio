@@ -22,12 +22,12 @@ export function ExperienceSection() {
         <SectionHeading
           label="// career.history"
           title="Work Experience"
-          subtitle="My professional journey building production systems"
+          subtitle="5.5 years delivering and supporting production software"
         />
 
         <div ref={ref} className="relative">
           {/* Timeline vertical line */}
-          <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-px -translate-x-1/2 overflow-hidden">
+          <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 overflow-hidden">
             <motion.div
               className="w-full timeline-line"
               initial={{ scaleY: 0, transformOrigin: 'top' }}
@@ -38,13 +38,13 @@ export function ExperienceSection() {
           </div>
 
           {/* Experience card */}
-          <div className="ml-16 md:ml-0 md:grid md:grid-cols-2 md:gap-12 items-start">
+          <div className="md:grid md:grid-cols-2 md:gap-10 lg:gap-12 items-start">
             {/* Left: Company info */}
             <motion.div
               variants={fadeInLeft}
               initial="hidden"
               animate={inView ? 'visible' : 'hidden'}
-              className="md:text-right md:pr-12 pb-8 md:pb-0"
+              className="md:text-right md:pr-10 lg:pr-12 pb-5 md:pb-0"
             >
               <div className="glass border border-dark-border rounded-2xl p-6 glow-card">
                 <div className="flex items-center gap-2 md:justify-end mb-2">
@@ -82,10 +82,10 @@ export function ExperienceSection() {
               variants={fadeInRight}
               initial="hidden"
               animate={inView ? 'visible' : 'hidden'}
-              className="md:pl-12"
+              className="md:pl-10 lg:pl-12"
             >
               <div className="glass border border-dark-border rounded-2xl p-6">
-                <p className="font-mono text-xs text-slate-500 mb-4">KEY RESPONSIBILITIES</p>
+                <p className="font-mono text-xs text-slate-500 mb-4">SELECTED CONTRIBUTIONS</p>
                 <ul className="space-y-3">
                   {exp.responsibilities.map((resp, i) => (
                     <motion.li

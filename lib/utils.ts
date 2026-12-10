@@ -7,28 +7,27 @@ export function cn(...inputs: ClassValue[]) {
 
 export const RESUME_DATA = {
   name: 'MD Shaz Ahmed',
-  title: 'Software Engineer (.NET / React.js)',
+  title: 'Full Stack Developer',
   phone: '+91 8867334395',
   email: 'shazahmed290@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mdshazahmed',
   github: 'https://github.com/shaz290',
   summary:
-    '.NET Backend Developer with 4.5 years of professional experience, including 3 years in backend development and 1.5 years in automation testing, delivering scalable and high-performance healthcare applications. Strong expertise in C#, ASP.NET Core, .NET 6/8, SQL Server, and backend system design. Experienced in microservices, CQRS, third-party integrations, and event-driven architectures using Apache Kafka. Hands-on exposure to React.js and Next.js for frontend integration and UI maintenance, with primary focus on backend services, APIs, and database optimization.',
+    'Full stack developer with 5.5 years of experience building healthcare and enterprise HCM platforms using C#, ASP.NET Core, SQL Server, MySQL, and React.js. Develop HCM workflows and mentor a team of 3 engineers. Experienced in microservices migration, CQRS, Apache Kafka event-driven architecture, REST API design, SQL performance tuning, and production support.',
   experience: [
     {
       company: 'Grasko Solution Pvt Ltd',
       location: 'Bangalore',
-      role: 'Software Engineer',
-      period: 'July 2021 – Present',
-      duration: '4.5 Years',
+      role: 'Full Stack Developer',
+      period: 'June 2021 – Present',
+      duration: '5.5 Years',
       responsibilities: [
-        'Backend Development using ASP.NET Core, .NET 6/8, and SQL Server for healthcare applications',
-        'System Integration — Fax & telephony integrations for seamless communication workflows',
-        'CQRS pattern implementation for scalable command-query separation architecture',
-        'Database optimization with ADO.NET & Entity Framework for high-performance queries',
-        'Event-driven architecture using Apache Kafka for real-time data streaming',
-        'Web scraping automation for data extraction pipelines',
-        'HCM module development covering hiring, onboarding, and management workflows',
+        'Build healthcare and enterprise HCM features across APIs, data layers, and React interfaces',
+        'Contribute to migrating an HCM module from a monolith to microservices for independent deployments',
+        'Use CQRS and Apache Kafka workflows to separate services and support asynchronous communication',
+        'Design and maintain ASP.NET Core REST APIs and third-party fax and telephony integrations',
+        'Improve production responsiveness by tuning SQL Server and MySQL queries, procedures, and indexes',
+        'Mentor three engineers and support production quality through issue resolution, code review, and unit tests',
       ],
     },
   ],
@@ -40,7 +39,7 @@ export const RESUME_DATA = {
     ],
     backend: [
       { name: 'ASP.NET Core', level: 92 },
-      { name: '.NET 6 / .NET 8', level: 90 },
+      { name: '.NET 5 / 6 / 8 / 10', level: 90 },
       { name: 'Entity Framework', level: 85 },
       { name: 'ADO.NET', level: 83 },
       { name: 'LINQ', level: 85 },

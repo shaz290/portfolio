@@ -6,9 +6,9 @@ import { cn } from '@/lib/utils'
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
   { label: 'Experience', href: '#experience' },
-  { label: 'Tech Stack', href: '#tech-stack' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -42,7 +42,7 @@ export function Navbar() {
       <motion.header
         initial={{ y: -100, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 2.3 }}
+        transition={{ duration: 0.45, ease: 'easeOut' }}
         className={cn(
           'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
           scrolled
@@ -65,7 +65,7 @@ export function Navbar() {
           </a>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1">
             {NAV_LINKS.map((link) => {
               const isActive = activeSection === link.href.slice(1)
               return (
@@ -89,7 +89,7 @@ export function Navbar() {
               )
             })}
             <a
-              href="/MD_Shaz_Ahmed_Software_Engineer_DotNet_4.5Yrs.pdf"
+              href="/Md_Shaz_Ahmed_DotNet_Full_Stack_Developer.pdf"
               download
               className="ml-2 px-4 py-2 text-sm font-medium rounded-lg bg-gradient-to-r from-neon-blue/10 to-neon-purple/10 border border-neon-blue/40 text-neon-blue hover:border-neon-blue transition-all duration-200 hover:shadow-neon-blue"
             >
@@ -99,9 +99,11 @@ export function Navbar() {
 
           {/* Mobile toggle */}
           <button
-            className="md:hidden w-9 h-9 flex flex-col items-center justify-center gap-1.5"
+            className="lg:hidden w-10 h-10 rounded-lg hover:bg-white/5 flex flex-col items-center justify-center gap-1.5"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-navigation"
           >
             <motion.span
               className="block w-6 h-0.5 bg-neon-blue"
@@ -126,7 +128,8 @@ export function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="fixed top-16 left-4 right-4 z-40 glass border border-dark-border rounded-2xl p-4 md:hidden"
+            id="mobile-navigation"
+            className="fixed top-20 left-4 right-4 z-40 glass border border-dark-border rounded-2xl p-4 lg:hidden max-h-[calc(100vh-5.5rem)] overflow-y-auto"
           >
             {NAV_LINKS.map((link) => (
               <a
@@ -139,7 +142,7 @@ export function Navbar() {
               </a>
             ))}
             <a
-              href="/MD_Shaz_Ahmed_Software_Engineer_DotNet_4.5Yrs.pdf"
+              href="/Md_Shaz_Ahmed_DotNet_Full_Stack_Developer.pdf"
               download
               className="block mt-3 py-3 px-4 text-center text-neon-blue border border-neon-blue/40 rounded-xl"
               onClick={() => setMobileOpen(false)}
