@@ -1,29 +1,29 @@
 import { Variants } from 'framer-motion'
 
 export const fadeInUp: Variants = {
-  hidden: { opacity: 0, y: 40 },
+  hidden: { opacity: 0, y: 14 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
 export const fadeInLeft: Variants = {
-  hidden: { opacity: 0, x: -60 },
+  hidden: { opacity: 0, y: 12 },
   visible: {
     opacity: 1,
-    x: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    y: 0,
+    transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
 export const fadeInRight: Variants = {
-  hidden: { opacity: 0, x: 60 },
+  hidden: { opacity: 0, y: 12 },
   visible: {
     opacity: 1,
-    x: 0,
-    transition: { duration: 0.7, ease: [0.22, 1, 0.36, 1] },
+    y: 0,
+    transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
@@ -32,27 +32,26 @@ export const staggerContainer: Variants = {
   visible: {
     opacity: 1,
     transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.1,
+      staggerChildren: 0.06,
     },
   },
 }
 
 export const scaleIn: Variants = {
-  hidden: { opacity: 0, scale: 0.8 },
+  hidden: { opacity: 0, scale: 0.97 },
   visible: {
     opacity: 1,
     scale: 1,
-    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
 export const slideInFromBottom: Variants = {
-  hidden: { opacity: 0, y: 80 },
+  hidden: { opacity: 0, y: 18 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
@@ -78,12 +77,12 @@ export const cardHover = {
   rest: {
     scale: 1,
     y: 0,
-    transition: { duration: 0.3, ease: 'easeOut' },
+    transition: { duration: 0.2, ease: 'easeOut' },
   },
   hover: {
-    scale: 1.02,
-    y: -6,
-    transition: { duration: 0.3, ease: 'easeOut' },
+    scale: 1.01,
+    y: -3,
+    transition: { duration: 0.2, ease: 'easeOut' },
   },
 }
 
@@ -92,18 +91,18 @@ export const navVariants: Variants = {
   visible: {
     y: 0,
     opacity: 1,
-    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.4, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
 export const heroTextVariants: Variants = {
-  hidden: { opacity: 0, y: 30 },
+  hidden: { opacity: 0, y: 12 },
   visible: (custom: number) => ({
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.8,
-      delay: custom * 0.15,
+      duration: 0.45,
+      delay: custom * 0.08,
       ease: [0.22, 1, 0.36, 1],
     },
   }),

@@ -45,7 +45,7 @@ export function Footer() {
                 href={s.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                whileHover={{ y: -2, scale: 1.1 }}
+                whileHover={{ y: -2, scale: 1.04 }}
                 className="w-8 h-8 glass border border-dark-border rounded-lg flex items-center justify-center text-xs font-mono text-slate-400 hover:text-neon-blue hover:border-neon-blue/40 transition-all"
               >
                 {s.label}

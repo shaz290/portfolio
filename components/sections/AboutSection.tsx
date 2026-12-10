@@ -22,10 +22,10 @@ export function AboutSection() {
 
         <div className="grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-stretch">
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 8 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: 0.5 }}
+            transition={{ duration: 0.4, ease: 'easeOut' }}
             className="rounded-3xl border border-white/10 bg-slate-950/65 p-6 md:p-8"
           >
             <p className="text-slate-300 leading-7">{RESUME_DATA.summary}</p>
@@ -42,10 +42,10 @@ export function AboutSection() {
             {STATS.map((stat, index) => (
               <motion.div
                 key={stat.label}
-                initial={{ opacity: 0, x: 12 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, y: 8 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.4, delay: index * 0.08 }}
+                transition={{ duration: 0.35, delay: index * 0.05, ease: 'easeOut' }}
                 className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.025] px-5 py-4"
               >
                 <span className="font-display text-3xl font-bold text-neon-blue">{stat.value}</span>

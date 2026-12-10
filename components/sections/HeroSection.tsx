@@ -1,6 +1,6 @@
 'use client'
 
-import { motion } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { RESUME_DATA } from '@/lib/utils'
 
 const HIGHLIGHTS = [
@@ -13,22 +13,38 @@ const HIGHLIGHTS = [
 ]
 
 export function HeroSection() {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <section
       id="hero"
       className="relative flex items-center overflow-hidden px-5 pt-28 pb-14 sm:px-6 sm:py-24 lg:min-h-[86vh] lg:px-12 lg:py-28 grid-bg"
     >
-      <div className="absolute -top-32 -right-24 w-[30rem] h-[30rem] rounded-full bg-neon-blue/10 blur-[120px] pointer-events-none" />
-      <div className="absolute -bottom-40 left-0 w-[28rem] h-[28rem] rounded-full bg-neon-purple/10 blur-[130px] pointer-events-none" />
+      <motion.div
+        aria-hidden="true"
+        className="absolute -top-32 -right-24 w-[30rem] h-[30rem] rounded-full bg-neon-blue/10 blur-[120px] pointer-events-none"
+        animate={prefersReducedMotion ? undefined : { x: [0, 18, 0], y: [0, -12, 0] }}
+        transition={{ duration: 18, repeat: Infinity, ease: 'easeInOut' }}
+      />
+      <motion.div
+        aria-hidden="true"
+        className="absolute -bottom-40 left-0 w-[28rem] h-[28rem] rounded-full bg-neon-purple/10 blur-[130px] pointer-events-none"
+        animate={prefersReducedMotion ? undefined : { x: [0, -14, 0], y: [0, 10, 0] }}
+        transition={{ duration: 22, repeat: Infinity, ease: 'easeInOut', delay: 0.5 }}
+      />
 
       <div className="relative z-10 max-w-6xl w-full mx-auto grid lg:grid-cols-[1.15fr_0.85fr] items-center gap-9 sm:gap-12 lg:gap-16">
         <motion.div
-          initial={{ opacity: 0, y: 18 }}
+          initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, ease: 'easeOut' }}
+          transition={{ duration: 0.45, ease: 'easeOut' }}
         >
           <div className="inline-flex items-center gap-2 rounded-full border border-green-400/20 bg-green-400/5 px-3.5 py-2 mb-7">
-            <span className="w-2 h-2 rounded-full bg-green-400" />
+            <motion.span
+              className="w-2 h-2 rounded-full bg-green-400"
+              animate={prefersReducedMotion ? undefined : { opacity: [1, 0.5, 1], scale: [1, 1.12, 1] }}
+              transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+            />
             <span className="text-xs font-medium text-slate-300">Open to opportunities</span>
           </div>
 
@@ -71,10 +87,16 @@ export function HeroSection() {
         </motion.div>
 
         <motion.aside
-          initial={{ opacity: 0, y: 18 }}
+          initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, delay: 0.12, ease: 'easeOut' }}
+          transition={{ duration: 0.45, delay: 0.1, ease: 'easeOut' }}
           aria-label="Professional snapshot"
+          whileHover={{
+            y: -3,
+            borderColor: 'rgba(0,212,255,0.24)',
+            boxShadow: '0 22px 55px rgba(0,212,255,0.08)',
+            transition: { duration: 0.22, ease: 'easeOut' },
+          }}
           className="rounded-3xl border border-white/10 bg-slate-950/80 p-6 md:p-8 shadow-2xl shadow-black/30"
         >
           <div className="flex items-start justify-between gap-4 border-b border-white/10 pb-6">
@@ -93,7 +115,7 @@ export function HeroSection() {
             <p className="font-mono text-xs tracking-widest text-slate-500 uppercase mb-4">Core technologies</p>
             <div className="flex flex-wrap gap-2">
               {HIGHLIGHTS.map((skill) => (
-                <span key={skill} className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-slate-300">
+                <span key={skill} className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-slate-300 transition-colors hover:border-neon-blue/30 hover:text-white">
                   {skill}
                 </span>
               ))}

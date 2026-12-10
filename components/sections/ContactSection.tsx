@@ -202,8 +202,8 @@ export function ContactSection() {
               <motion.button
                 type="submit"
                 disabled={status === 'sending'}
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
+                whileHover={{ scale: 1.01 }}
+                whileTap={{ scale: 0.99 }}
                 className="w-full py-3.5 rounded-xl font-semibold text-sm bg-gradient-to-r from-neon-blue to-neon-purple text-dark-base transition-all duration-200 hover:shadow-neon-strong disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {status === 'sending'
@@ -217,7 +217,7 @@ export function ContactSection() {
 
               {status === 'success' && (
                 <motion.p
-                  initial={{ opacity: 0, y: 10 }}
+                  initial={{ opacity: 0, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
                   className="text-green-400 text-xs text-center font-mono"
                 >

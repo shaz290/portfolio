@@ -15,9 +15,9 @@ export function SectionHeading({ label, title, subtitle }: SectionHeadingProps) 
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 10 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
       className="text-center mb-10 md:mb-14"
     >
       <p className="font-mono text-xs tracking-widest text-neon-blue uppercase mb-3">{label}</p>
@@ -30,16 +30,18 @@ export function SectionHeading({ label, title, subtitle }: SectionHeadingProps) 
       <div className="flex items-center justify-center gap-2 mt-6">
         <motion.div
           className="h-px bg-gradient-to-r from-transparent to-neon-blue"
-          initial={{ width: 0 }}
-          animate={inView ? { width: 80 } : {}}
-          transition={{ duration: 0.8, delay: 0.3 }}
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.35, delay: 0.1 }}
+          style={{ width: 56 }}
         />
         <div className="w-2 h-2 rounded-full bg-neon-blue shadow-neon-blue" />
         <motion.div
           className="h-px bg-gradient-to-l from-transparent to-neon-purple"
-          initial={{ width: 0 }}
-          animate={inView ? { width: 80 } : {}}
-          transition={{ duration: 0.8, delay: 0.3 }}
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.35, delay: 0.1 }}
+          style={{ width: 56 }}
         />
       </div>
     </motion.div>

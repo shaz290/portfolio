@@ -40,7 +40,7 @@ export function Navbar() {
   return (
     <>
       <motion.header
-        initial={{ y: -100, opacity: 0 }}
+        initial={{ y: -12, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.45, ease: 'easeOut' }}
         className={cn(
@@ -55,7 +55,7 @@ export function Navbar() {
           <a href="#" className="flex items-center gap-3 group">
             <motion.div
               className="w-9 h-9 rounded-lg glass border-neon flex items-center justify-center text-sm font-display font-bold text-neon-blue"
-              whileHover={{ scale: 1.1, rotate: 5 }}
+              whileHover={{ scale: 1.04 }}
             >
               S
             </motion.div>
@@ -81,7 +81,7 @@ export function Navbar() {
                     <motion.span
                       layoutId="nav-pill"
                       className="absolute inset-0 rounded-lg glass border border-neon-blue/30"
-                      transition={{ type: 'spring', stiffness: 380, damping: 30 }}
+                      transition={{ duration: 0.22, ease: 'easeOut' }}
                     />
                   )}
                   <span className="relative z-10">{link.label}</span>
@@ -125,7 +125,7 @@ export function Navbar() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             id="mobile-navigation"

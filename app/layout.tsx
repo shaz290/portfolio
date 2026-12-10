@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { MotionConfig } from 'framer-motion'
+import { ScrollProgress } from '@/components/ui/ScrollProgress'
 import '../styles/globals.css'
 
 export const metadata: Metadata = {
@@ -55,9 +57,12 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className="bg-dark-base text-slate-200 font-body antialiased relative overflow-x-hidden">
-        <div className="relative z-10">
-          {children}
-        </div>
+        <MotionConfig reducedMotion="user">
+          <ScrollProgress />
+          <div className="relative z-10">
+            {children}
+          </div>
+        </MotionConfig>
       </body>
     </html>
   )

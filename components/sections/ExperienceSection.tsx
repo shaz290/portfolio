@@ -30,9 +30,9 @@ export function ExperienceSection() {
           <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px -translate-x-1/2 overflow-hidden">
             <motion.div
               className="w-full timeline-line"
-              initial={{ scaleY: 0, transformOrigin: 'top' }}
-              animate={inView ? { scaleY: 1 } : {}}
-              transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
+              initial={{ opacity: 0 }}
+              animate={inView ? { opacity: 1 } : {}}
+              transition={{ duration: 0.4 }}
               style={{ height: '100%' }}
             />
           </div>
@@ -70,9 +70,9 @@ export function ExperienceSection() {
             {/* Timeline dot */}
             <div className="hidden md:block absolute left-1/2 top-8 -translate-x-1/2">
               <motion.div
-                initial={{ scale: 0 }}
-                animate={inView ? { scale: 1 } : {}}
-                transition={{ delay: 0.3, type: 'spring', stiffness: 200 }}
+                initial={{ opacity: 0 }}
+                animate={inView ? { opacity: 1 } : {}}
+                transition={{ delay: 0.12, duration: 0.35 }}
                 className="w-5 h-5 rounded-full bg-gradient-to-r from-neon-blue to-neon-purple shadow-neon-blue border-4 border-dark-base"
               />
             </div>
@@ -90,9 +90,9 @@ export function ExperienceSection() {
                   {exp.responsibilities.map((resp, i) => (
                     <motion.li
                       key={i}
-                      initial={{ opacity: 0, x: 20 }}
-                      animate={inView ? { opacity: 1, x: 0 } : {}}
-                      transition={{ delay: 0.3 + i * 0.08 }}
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={inView ? { opacity: 1, y: 0 } : {}}
+                      transition={{ delay: 0.12 + i * 0.05, duration: 0.35 }}
                       className="flex gap-3 text-sm text-slate-300 leading-relaxed"
                     >
                       <span className="text-neon-blue mt-0.5 shrink-0">▸</span>

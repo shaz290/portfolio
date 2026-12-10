@@ -55,11 +55,10 @@ export function CertificationsSection() {
 
               {/* Animated bottom bar */}
               <motion.div
-                className="absolute bottom-0 left-0 h-0.5 bg-gradient-to-r from-neon-blue to-neon-purple"
-                initial={{ scaleX: 0, transformOrigin: 'left' }}
-                animate={inView ? { scaleX: 1 } : {}}
-                transition={{ duration: 0.8, delay: 0.3 + i * 0.2 }}
-                style={{ width: '100%' }}
+                className="absolute bottom-0 left-0 h-0.5 w-full bg-gradient-to-r from-neon-blue to-neon-purple"
+                initial={{ opacity: 0 }}
+                animate={inView ? { opacity: 1 } : {}}
+                transition={{ duration: 0.3, delay: 0.1 + i * 0.06 }}
               />
             </motion.div>
           ))}

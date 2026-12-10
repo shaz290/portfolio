@@ -41,11 +41,18 @@ export function ProjectsSection() {
           {projects.map((project, index) => (
             <motion.article
               key={project.name}
-              initial={{ opacity: 0, y: 18 }}
+              initial={{ opacity: 0, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.45, delay: index * 0.08 }}
-              className="flex flex-col rounded-3xl border border-white/10 bg-slate-950/70 p-6 md:p-8 hover:border-neon-blue/30 transition-colors"
+              transition={{ duration: 0.4, delay: index * 0.06, ease: 'easeOut' }}
+              whileHover={{
+                y: -4,
+                borderColor: 'rgba(0,212,255,0.32)',
+                boxShadow: '0 20px 50px rgba(0,212,255,0.08)',
+                transition: { duration: 0.22, ease: 'easeOut' },
+              }}
+              whileTap={{ scale: 0.995 }}
+              className="flex flex-col rounded-3xl border border-white/10 bg-slate-950/70 p-6 md:p-8"
             >
               <p className="font-mono text-xs tracking-widest text-neon-blue uppercase mb-3">
                 {project.type}

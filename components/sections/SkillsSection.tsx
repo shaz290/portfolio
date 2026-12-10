@@ -26,16 +26,21 @@ export function SkillsSection() {
           {SKILL_GROUPS.map((group, index) => (
             <motion.div
               key={group.title}
-              initial={{ opacity: 0, y: 14 }}
+              initial={{ opacity: 0, y: 8 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.4, delay: index * 0.05 }}
+              transition={{ duration: 0.35, delay: index * 0.05, ease: 'easeOut' }}
+              whileHover={{
+                y: -3,
+                borderColor: 'rgba(0,212,255,0.3)',
+                transition: { duration: 0.2, ease: 'easeOut' },
+              }}
               className="rounded-2xl border border-white/10 bg-slate-950/65 p-5 md:p-6"
             >
               <h3 className="text-sm font-semibold text-white mb-4">{group.title}</h3>
               <div className="flex flex-wrap gap-2">
                 {group.skills.map((skill) => (
-                  <span key={skill.name} className="rounded-lg bg-white/[0.05] px-3 py-2 text-xs text-slate-300">
+                  <span key={skill.name} className="rounded-lg bg-white/[0.05] px-3 py-2 text-xs text-slate-300 transition-colors hover:bg-neon-blue/10 hover:text-white">
                     {skill.name}
                   </span>
                 ))}
@@ -43,10 +48,10 @@ export function SkillsSection() {
             </motion.div>
           ))}
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
+            initial={{ opacity: 0, y: 8 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.4, delay: 0.25 }}
+            transition={{ duration: 0.35, delay: 0.2, ease: 'easeOut' }}
             className="rounded-2xl border border-white/10 bg-slate-950/65 p-5 md:p-6"
           >
             <h3 className="text-sm font-semibold text-white mb-4">Engineering practices</h3>
