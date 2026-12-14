@@ -11,6 +11,7 @@ export function ProjectsSection() {
       description: 'A personal finance project exploring a simple, approachable way to manage everyday money.',
       url: 'https://pennywise-eqw.pages.dev/',
       action: 'Open Penny Wise',
+      apkUrl: 'https://drive.google.com/drive/folders/1VsXaxgvU2DHT7veVDbPwehW_RbbQ2h5A',
     },
     {
       name: 'Ahsan Prompt',
@@ -72,6 +73,17 @@ export function ProjectsSection() {
               >
                 {project.action} <span aria-hidden="true">↗</span>
               </a>
+              {'apkUrl' in project && (
+                <a
+                  href={project.apkUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Download Penny Wise Android APK"
+                  className="inline-flex items-center gap-2 self-start mt-3 px-4 py-2.5 rounded-xl border border-white/15 text-slate-200 hover:border-neon-blue/50 hover:text-neon-blue transition-colors text-sm font-semibold"
+                >
+                  Android APK <span aria-hidden="true">↗</span>
+                </a>
+              )}
             </motion.article>
           ))}
         </div>
